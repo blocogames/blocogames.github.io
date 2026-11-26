@@ -63,6 +63,17 @@ a {
   background: var(--card);
 }
 
+/* Google's badge image has transparent padding built in, so it sits flush left with a negative margin. */
+.store-badge {
+  display: inline-block;
+  margin-left: -10px;
+}
+
+.store-badge img {
+  display: block;
+  height: 80px;
+}
+
 footer {
   margin-top: 48px;
   font-size: 14px;
