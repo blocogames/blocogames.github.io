@@ -6,9 +6,13 @@ The public website for Bloco Games: a studio page listing the games, one folder 
 index.html           studio page, links to each game
 app-ads.txt          one AdMob line, covers every game in the AdMob account
 style.css            shared styles
+site.js              fade-in sections and the floating logo (pages work without it)
+img/, fonts/         made by `python3 -I tools/make_site_assets.py` in the game repository
 blokkari/index.html  Blokkari's page
 blokkari/privacy.html
 ```
+
+To preview locally: `python3 -m http.server 8765 --directory site`, then open http://localhost:8765.
 
 ## Before publishing
 

@@ -4,29 +4,149 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Bloco Games</title>
-    <meta name="description" content="Bloco Games: relaxing puzzle games for Android." />
+    <meta name="description" content="Bloco Games: calm, clever puzzle games for Android. Makers of Blokkari." />
+    <meta property="og:title" content="Bloco Games" />
+    <meta property="og:description" content="Calm, clever puzzle games for Android. Makers of Blokkari." />
+    <meta property="og:image" content="https://blocogames.github.io/img/share.jpg" />
+    <meta property="og:url" content="https://blocogames.github.io/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0d1230" />
     <link rel="icon" href="blokkari/icon.png" />
+    <link rel="preload" href="fonts/lato-black.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="style.css" />
+    <script src="site.js" defer></script>
   </head>
   <body>
-    <main>
-      <header>
-        <h1>Bloco Games</h1>
-      </header>
-      <p>Small, relaxing puzzle games for Android.</p>
-
-      <h2>Games</h2>
-      <a class="card game" href="blokkari/">
-        <img src="blokkari/icon.png" alt="" />
-        <span>
-          <strong>Blokkari</strong>
-          <span>An 8×8 block puzzle. Free on Google Play.</span>
-        </span>
+    <header class="site-header">
+      <a class="brand" href="./">
+        <span class="brand-mark" aria-hidden="true"
+          ><i style="--c: #e8524a"></i><i style="--c: #f39a2b"></i><i style="--c: #f5cf3c"></i><i></i
+          ><i style="--c: #5fc855"></i><i></i><i style="--c: #3cc3e0"></i><i style="--c: #4a7be8"></i
+          ><i style="--c: #a35ce0"></i
+        ></span>
+        Bloco Games
       </a>
+      <nav class="site-nav">
+        <a class="nav-link" href="#games">Games</a>
+        <a class="nav-link" href="#news">News</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <a class="pill" href="https://play.google.com/store/apps/details?id=io.github.blocogames.blokkari">Get Blokkari</a>
+      </nav>
+    </header>
 
-      <h2>Support</h2>
-      <p>Questions or problems? Email <a href="mailto:blocogamesstudio@gmail.com">blocogamesstudio@gmail.com</a>.</p>
-      <footer><a href="blokkari/privacy.html">Blokkari privacy policy</a></footer>
+    <div class="float-logo" aria-hidden="true">
+      <span class="fb" style="--x: 0; --y: 0; --dx: -1; --dy: -1; --r: -8deg; --d: 0s"><img src="img/block-red.png" alt="" /></span>
+      <span class="fb" style="--x: 1; --y: 0; --dx: 0.1; --dy: -1.4; --r: 6deg; --d: -1.2s"><img src="img/block-orange.png" alt="" /></span>
+      <span class="fb" style="--x: 2; --y: 0; --dx: 1.1; --dy: -0.9; --r: 10deg; --d: -2.5s"><img src="img/block-yellow.png" alt="" /></span>
+      <span class="fb" style="--x: 1; --y: 1; --dx: 0.2; --dy: 0.1; --r: -4deg; --d: -3.1s"><img src="img/block-green.png" alt="" /></span>
+      <span class="fb" style="--x: 0; --y: 2; --dx: -1.2; --dy: 1; --r: 9deg; --d: -0.7s"><img src="img/block-cyan.png" alt="" /></span>
+      <span class="fb" style="--x: 1; --y: 2; --dx: -0.1; --dy: 1.4; --r: -7deg; --d: -1.9s"><img src="img/block-blue.png" alt="" /></span>
+      <span class="fb" style="--x: 2; --y: 2; --dx: 1; --dy: 1.1; --r: 5deg; --d: -4s"><img src="img/block-purple.png" alt="" /></span>
+    </div>
+
+    <main>
+      <section class="screen hero">
+        <div class="wrap">
+          <p class="eyebrow">Our mission</p>
+          <h1 class="display">Calm, clever puzzles for <em>everyone.</em></h1>
+          <p class="lead">
+            Bloco Games is a small independent studio making relaxing puzzle games for Android. Easy to learn, free to
+            play, no rush.
+          </p>
+        </div>
+        <a class="scroll-hint" href="#games">Scroll to discover</a>
+      </section>
+
+      <section class="screen" id="games">
+        <div class="wrap showcase reveal">
+          <div>
+            <p class="eyebrow">Our games</p>
+            <img class="wordmark" src="img/blokkari-wordmark.png" alt="Blokkari" width="1046" height="189" />
+            <p class="lead">
+              A relaxing 8×8 block puzzle. Drag pieces onto the board, fill rows and columns to clear them, and chain
+              clears into big combos.
+            </p>
+            <ul class="chips">
+              <li>Free</li>
+              <li>No timer</li>
+              <li>No sign-up</li>
+            </ul>
+            <div class="actions">
+              <a class="store-badge" href="https://play.google.com/store/apps/details?id=io.github.blocogames.blokkari">
+                <img
+                  src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
+                  alt="Get it on Google Play"
+                  width="646"
+                  height="250"
+                />
+              </a>
+              <a class="more" href="blokkari/">More about Blokkari</a>
+            </div>
+          </div>
+          <div class="phones two">
+            <div class="phone"><img src="img/shot-2-drag.webp" alt="Blokkari: placing a piece to clear a row" width="540" height="1148" /></div>
+            <div class="phone"><img src="img/shot-4-over.webp" alt="Blokkari: a new best score" width="540" height="1148" /></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen" id="news">
+        <div class="wrap reveal">
+          <p class="eyebrow">News</p>
+          <ul class="list">
+            <li>
+              <time datetime="2026-11-25">Nov 25, 2026</time>
+              <a href="https://play.google.com/store/apps/details?id=io.github.blocogames.blokkari">Blokkari is out on Google Play</a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="screen" id="community">
+        <div class="wrap reveal">
+          <p class="eyebrow">Community</p>
+          <h2 class="display">Come play <em>with us.</em></h2>
+          <div class="socials">
+            <a href="https://play.google.com/store/apps/developer?id=Bloco+Games">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17l14-8.5z" /></svg>
+              Google Play
+            </a>
+            <!-- Add the studio's social accounts here, for example:
+            <a href="https://www.tiktok.com/@HANDLE">TikTok</a>
+            <a href="https://www.youtube.com/@HANDLE">YouTube</a>
+            -->
+            <a href="mailto:blocogamesstudio@gmail.com">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zm2 2v.5l7 4.5 7-4.5V7zm0 2.9V17h14V9.9l-7 4.5z" /></svg>
+              Email us
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen" id="contact">
+        <div class="wrap reveal">
+          <p class="eyebrow">Contact</p>
+          <div class="contact">
+            <ul>
+              <li>Support and questions about our games</li>
+              <li>Creators and collaborations</li>
+              <li>Press and business</li>
+            </ul>
+            <div>
+              <p class="lead" style="margin: 0 0 8px">One inbox for all of it:</p>
+              <a class="email" href="mailto:blocogamesstudio@gmail.com">blocogamesstudio@gmail.com</a>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>© 2026 Bloco Games</p>
+        <a href="blokkari/privacy.html">Blokkari privacy policy</a>
+        <p>Google Play and the Google Play logo are trademarks of Google LLC.</p>
+      </div>
+    </footer>
   </body>
 </html>

@@ -4,34 +4,122 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Blokkari</title>
-    <meta name="description" content="Blokkari: a relaxing 8×8 block puzzle for Android." />
+    <meta name="description" content="Blokkari: a relaxing 8×8 block puzzle for Android. Free on Google Play." />
+    <meta property="og:title" content="Blokkari" />
+    <meta property="og:description" content="A relaxing 8×8 block puzzle for Android. Free on Google Play." />
+    <meta property="og:image" content="https://blocogames.github.io/img/share.jpg" />
+    <meta property="og:url" content="https://blocogames.github.io/blokkari/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0d1230" />
     <link rel="icon" href="icon.png" />
+    <link rel="preload" href="../fonts/lato-black.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="../style.css" />
+    <script src="../site.js" defer></script>
   </head>
   <body>
+    <header class="site-header">
+      <a class="brand" href="../">
+        <span class="brand-mark" aria-hidden="true"
+          ><i style="--c: #e8524a"></i><i style="--c: #f39a2b"></i><i style="--c: #f5cf3c"></i><i></i
+          ><i style="--c: #5fc855"></i><i></i><i style="--c: #3cc3e0"></i><i style="--c: #4a7be8"></i
+          ><i style="--c: #a35ce0"></i
+        ></span>
+        Bloco Games
+      </a>
+      <nav class="site-nav">
+        <a class="nav-link" href="#features">Features</a>
+        <a class="nav-link" href="#support">Support</a>
+        <a class="pill" href="https://play.google.com/store/apps/details?id=io.github.blocogames.blokkari">Get Blokkari</a>
+      </nav>
+    </header>
+
     <main>
-      <header>
-        <img src="icon.png" alt="" />
-        <h1>Blokkari</h1>
-      </header>
-      <div class="card">
-        <p>
-          A relaxing block puzzle. Drag pieces onto the 8×8 board, fill whole rows or columns to clear them, and chain
-          clears into combos for big scores. No timer, no sign-up.
-        </p>
-        <a class="store-badge" href="https://play.google.com/store/apps/details?id=io.github.blocogames.blokkari">
-          <img
-            src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
-            alt="Get it on Google Play"
-          />
-        </a>
-      </div>
-      <h2>Support</h2>
-      <p>Questions or problems? Email <a href="mailto:blocogamesstudio@gmail.com">blocogamesstudio@gmail.com</a>.</p>
-      <footer>
-        <a href="privacy.html">Privacy policy</a> · <a href="../">Bloco Games</a>
-        <p>Google Play and the Google Play logo are trademarks of Google LLC.</p>
-      </footer>
+      <section class="screen hero">
+        <div class="wrap showcase">
+          <div>
+            <h1><img class="wordmark" src="../img/blokkari-wordmark.png" alt="Blokkari" width="1046" height="189" /></h1>
+            <p class="lead">
+              A relaxing block puzzle. Drag pieces onto the 8×8 board, fill whole rows or columns to clear them, and
+              chain clears into combos for big scores.
+            </p>
+            <ul class="chips">
+              <li>Free</li>
+              <li>No timer</li>
+              <li>No sign-up</li>
+            </ul>
+            <div class="actions">
+              <a class="store-badge" href="https://play.google.com/store/apps/details?id=io.github.blocogames.blokkari">
+                <img
+                  src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
+                  alt="Get it on Google Play"
+                  width="646"
+                  height="250"
+                />
+              </a>
+            </div>
+          </div>
+          <div class="phones">
+            <div class="phone"><img src="../img/shot-1-board.webp" alt="A game in progress" width="540" height="1148" /></div>
+            <div class="phone"><img src="../img/shot-2-drag.webp" alt="Placing a piece to clear a row" width="540" height="1148" /></div>
+            <div class="phone"><img src="../img/shot-4-over.webp" alt="Game over with a new best score" width="540" height="1148" /></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen" id="features">
+        <div class="wrap reveal">
+          <p class="eyebrow">How to play</p>
+          <h2 class="display">Drag. Drop. <em>Clear!</em></h2>
+          <div class="features">
+            <div class="feature">
+              <span class="brand-mark" aria-hidden="true"
+                ><i style="--c: #5fc855"></i><i style="--c: #5fc855"></i><i style="--c: #5fc855"></i><i></i><i></i><i></i><i></i><i></i><i></i
+              ></span>
+              <h3>Fill a line</h3>
+              <p>Complete a row or a column and it clears, making room for the next pieces.</p>
+            </div>
+            <div class="feature">
+              <span class="brand-mark" aria-hidden="true"
+                ><i style="--c: #f39a2b"></i><i></i><i></i><i style="--c: #f39a2b"></i><i style="--c: #f39a2b"></i><i style="--c: #f39a2b"></i><i style="--c: #f39a2b"></i><i></i><i></i
+              ></span>
+              <h3>Chain combos</h3>
+              <p>Clear lines move after move, or several at once, and your score multiplies.</p>
+            </div>
+            <div class="feature">
+              <span class="brand-mark" aria-hidden="true"
+                ><i></i><i style="--c: #4a7be8"></i><i></i><i style="--c: #4a7be8"></i><i style="--c: #4a7be8"></i><i style="--c: #4a7be8"></i><i></i><i></i><i></i
+              ></span>
+              <h3>Your own pace</h3>
+              <p>No timer and no sign-up. Play a quick round or a long one, and beat your best score.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen" id="support">
+        <div class="wrap reveal">
+          <p class="eyebrow">Support</p>
+          <div class="contact">
+            <ul>
+              <li>Questions or problems with the game</li>
+              <li>Ideas and feedback</li>
+              <li><a href="privacy.html">Privacy policy</a></li>
+            </ul>
+            <div>
+              <p class="lead" style="margin: 0 0 8px">Email us:</p>
+              <a class="email" href="mailto:blocogamesstudio@gmail.com">blocogamesstudio@gmail.com</a>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>© 2026 <a href="../">Bloco Games</a></p>
+        <a href="privacy.html">Privacy policy</a>
+        <p>Google Play and the Google Play logo are trademarks of Google LLC.</p>
+      </div>
+    </footer>
   </body>
 </html>
